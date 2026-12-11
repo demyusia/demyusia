@@ -26,10 +26,14 @@
 
 ### 🚀 Портфолио проектов
 
-* 🌐 ** [UI Automation](https://github.com/demyusia/StBurg_UI)** − Автоматизация UI-тестирования веб-интерфейса Stellar Burgers (Java, Selenium WebDriver, Page Object Model, кроссбраузерные тесты, гибридный подход UI+API).
-* 🔌 ** [API Automation](https://github.com/demyusia/StBurg_REST_API)** − Автоматизация тестирования REST API бэкенда Stellar Burgers (Java, RestAssured, JUnit 4, Lombok, JavaFaker, Allure Report).
-* 🧪 ** [Unit Tests](https://github.com/demyusia/StBurg_unit_tests)** − Модульное тестирование бизнес-логики калькулятора заказов Stellar Burgers (JUnit 4, Mockito, 100% покрытие кода с JaCoCo).
 * 📝 ** [Manual QA](https://github.com/demyusia/Manual_QA)** − Ручное тестирование веб-интерфейса и мобильного приложения «Яндекс Самокат» (анализ требований, тест-дизайн, разработка тестовой документации и баг-репортов).
+* 🌐 ** [UI Automation: Stellar Burgers](https://github.com/demyusia/StBurg_UI)** − Автоматизация UI-тестирования веб-интерфейса Stellar Burgers (Java, Selenium WebDriver, Page Object Model, кроссбраузерные тесты, гибридный подход UI+API).
+* 🔌 ** [API Automation: Stellar Burgers](https://github.com/demyusia/StBurg_REST_API)** − Автоматизация тестирования REST API бэкенда Stellar Burgers (Java, RestAssured, JUnit 4, Lombok, JavaFaker, Allure Report).
+* 🧪 ** [Unit Tests: Stellar Burgers](https://github.com/demyusia/StBurg_unit_tests)** − Модульное тестирование бизнес-логики калькулятора заказов Stellar Burgers (JUnit 4, Mockito, 100% покрытие кода с JaCoCo).
+* 🌐 ** [UI Automation: Самокат](https://github.com/demyusia/scooter-ui-tests)** − Автоматизация UI-тестирования сервиса «Яндекс Самокат» (Java, Selenium WebDriver, Page Object Model, параметризованные тесты, Chrome и Firefox, Allure Report, CI).
+* 🔌 ** [API Automation: Самокат](https://github.com/demyusia/samokat-api-tests)** − Автоматизация тестирования REST API сервиса «Яндекс Самокат» (Java, RestAssured, JUnit 4, Allure Report, CI).
+* 🧪 ** [Unit Tests: кошачьи](https://github.com/demyusia/cats-units-tests)** − Модульное тестирование классов Feline, Cat, Lion, AlexLion (JUnit 4, Mockito, 100% покрытие целевых классов с JaCoCo, CI).
+  
 ---
 
 ### 💬 Контакты для связи
