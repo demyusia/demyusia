@@ -15,11 +15,11 @@
 | Направление | Инструменты и технологии |
 | :--- | :--- |
 | **Языки и Core** | Java Core, ООП, Collections, Stream API, Lombok |
-| **Автоматизация UI** | Selenium WebDriver, Selenide, Page Object Model (POM), Кроссбраузерное тестирование |
+| **Автоматизация UI** | Selenium WebDriver, Page Object Model (POM), Кроссбраузерное тестирование |
 | **Автоматизация API** | REST Assured, Gson, JSON, Postman, Swagger, Apidoc |
 | **Модульное тестирование** | JUnit, Mockito (симуляция зависимостей), JaCoCo (Code Coverage) |
-| **Инструменты и сборка** | Maven, Git, IntelliJ IDEA|
-| **Тест-дизайн и анализ** | Figma, Chrome DevTools, Charles Proxy, Android Studio, XML, Тест-кейсы, Чек-листы |
+| **Инструменты и сборка** | Maven, Git, GitHub Actions (CI/CD), Allure Report, IntelliJ IDEA |
+| **Тест-дизайн и анализ** | Figma, Chrome DevTools, Android Studio, XML, Тест-кейсы, Чек-листы |
 | **Аналитический бэкграунд** | Бизнес-анализ, аудит данных, верификация расчетов, управление процессами (BPM)|
 
 ---
